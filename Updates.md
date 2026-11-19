@@ -1,32 +1,32 @@
 # Updates
 
-**Updates** sucht neue Versionen von FLAtlas Server in den GitHub-Releases und installiert sie. Suchen dürfen Administratoren, installieren und einstellen nur der Inhaber.
+**Updates** looks for new versions of FLAtlas Server in the GitHub releases and installs them. Administrators may check; only the owner may install and change the settings.
 
-![Seite Updates](images/updates.png)
+![Updates page](images/updates.png)
 
-## Oben: Version und neuestes Release
+## Top: version and latest release
 
-* **FLAtlas Server v…** ist die installierte Version. **aktuell** heißt: Es gibt nichts Neueres. **Update auf v… verfügbar** heißt: Es gibt eine neue Version.
-* **Jetzt suchen** fragt sofort bei GitHub nach. Darunter steht, wann zuletzt gesucht wurde.
-* Darunter das neueste Release mit Datum, Größe und den **Release-Notizen**. **Release auf GitHub** öffnet die Releaseseite.
-* **Update installieren** (nur Inhaber, nur wenn eine neue Version da ist).
+* **FLAtlas Server v…** is the installed version. **up to date** means there is nothing newer. **Update to v… available** means there is a new version.
+* **Check now** asks GitHub right away. Below it you see when it last checked.
+* Below that, the latest release with date, size and the **release notes**. **Release on GitHub** opens the release page.
+* **Install update** (owner only, only when a new version exists).
 
-## Was beim Installieren passiert
+## What happens during installation
 
-1. Der Server lädt das Paket und prüft die **Prüfsumme** des Downloads.
-2. Er prüft die Prüfsumme **jeder einzelnen Datei** im Paket.
-3. Alle Server werden beendet, die Programmdateien ersetzt, und alles startet neu. **Spieler werden dabei getrennt.**
+1. The server downloads the package and verifies the **checksum** of the download.
+2. It verifies the checksum of **every single file** in the package.
+3. All servers are stopped, the program files are replaced, and everything restarts. **Players are disconnected.**
 
-Die Seite zeigt den Fortschritt: Suche läuft, Lade herunter, Installiere, … ist installiert. Schlägt ein Schritt fehl, steht hier der Grund, und die alte Version läuft weiter.
+The page shows the progress: checking, downloading, installing, … is installed. If a step fails, the reason is shown here and the old version keeps running.
 
-Ein Update enthält nur Programmdateien dieses Projekts. Die Dateien des Spiels, Konten, Einstellungen und Backups im Ordner `data` bleiben, wie sie sind. Am besten installierst du Updates, wenn wenige Spieler online sind, und kündigst sie unter [[Nachrichten]] an.
+An update only contains this project's program files. The game's files and the accounts, settings and backups in the `data` folder stay as they are. Best install updates when few players are online, and announce them under [[Messages]].
 
-## Einstellungen
+## Settings
 
-| Feld | Bedeutung |
+| Field | Meaning |
 | --- | --- |
-| **GitHub-Repository** | Woher die Updates kommen, Standard `flathack/FLAtlas-FL-Server`. |
-| **Einmal am Tag automatisch suchen** | Die Verwaltung sucht selbst; eine neue Version erscheint dann als Hinweis im Menü. Installiert wird nie automatisch. |
-| **Auch Vorabversionen anbieten** | Bietet auch Releases an, die auf GitHub als Vorabversion markiert sind. |
+| **GitHub repository (owner/name)** | Where the updates come from, default `flathack/FLAtlas-FL-Server`. |
+| **Check automatically once a day** | The administration checks by itself; a new version then shows as a hint in the menu. It never installs automatically. |
+| **Offer pre-releases too** | Also offers releases marked as pre-release on GitHub. |
 
-Die Suche fragt nur die öffentliche GitHub-Schnittstelle; dabei werden keine Daten deines Servers gesendet.
+The check only asks the public GitHub API; no data about your server is sent.

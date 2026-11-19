@@ -1,37 +1,37 @@
 **[[FLAtlas Server|Home]]**
 
-**Loslegen**
+**Get started**
 * [[Installation]]
-* [[Erste Schritte|Erste-Schritte]]
-* [[Rollen und Rechte|Rollen-und-Rechte]]
+* [[Getting Started|Getting-Started]]
+* [[Roles and Permissions|Roles-and-Permissions]]
 
-**Betrieb**
+**Operation**
 * [[Server]]
-* [[Übersicht]]
-* [[Karte]]
-* [[Nachrichten]]
-* [[Konsole]]
-* [[Serverprotokoll]]
+* [[Overview]]
+* [[Map]]
+* [[Messages]]
+* [[Console]]
+* [[Server Log|Server-Log]]
 
-**Spieler**
-* [[Spieler online|Spieler-online]]
-* [[Konten]]
-* [[Charaktere]]
+**Players**
+* [[Players Online|Players-Online]]
+* [[Accounts]]
+* [[Characters]]
 * [[Backups]]
-* [[Spielstart]]
-* [[Spielmechaniken]]
+* [[New Players|New-Players]]
+* [[Game Mechanics|Game-Mechanics]]
 * [[Anti-Cheat]]
 
-**Verwaltung**
-* [[Einstellungen]]
-* [[Admin-Zugänge]]
-* [[Änderungsverlauf]]
+**Administration**
+* [[Settings]]
+* [[Admin Logins|Admin-Logins]]
+* [[Change History|Change-History]]
 * [[Updates]]
-* [[Mein Zugang|Mein-Zugang]]
-* [[Über]]
+* [[My Login|My-Login]]
+* [[About]]
 
-**Nachschlagen**
-* [[Befehle]]
-* [[Mehrere Server und Mods|Mehrere-Server-und-Mods]]
-* [[Daten und Sicherheit|Daten-und-Sicherheit]]
-* [[Fehlerbehebung]]
+**Reference**
+* [[Commands]]
+* [[Multiple Servers and Mods|Multiple-Servers-and-Mods]]
+* [[Data and Security|Data-and-Security]]
+* [[Troubleshooting]]

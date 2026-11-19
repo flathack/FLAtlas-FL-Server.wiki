@@ -1,33 +1,33 @@
 # Backups
 
-**Backups** (ab Administrator) sichert alle Konten des gewählten Servers und stellt sie wieder her.
+**Backups** (administrator or higher) backs up all accounts of the selected server and restores them.
 
-![Seite Backups](images/backups.png)
+![Backups page](images/backups.png)
 
-## Gespeicherte Backups
+## Saved backups
 
-Jede Zeile ist ein Backup mit Zeit, Art, wer es angelegt hat und wie viele Konten und Charaktere es enthält.
+Each row is a backup with time, kind, who created it and how many accounts and characters it contains.
 
-| Art | Entsteht |
+| Kind | Created |
 | --- | --- |
-| **Manuell** | Mit **Jetzt sichern**. Bleibt, bis du es löschst. |
-| **Täglich** | Einmal am Tag automatisch. Ältere löscht der Server selbst. |
-| **Vor Wiederherstellung** | Automatisch, bevor ein Backup zurückgespielt wird. |
+| **Manual** | With **Back up now**. Kept until you delete it. |
+| **Daily** | Automatically once a day. The server deletes older ones by itself. |
+| **Before restore** | Automatically, before a backup is restored. |
 
-Knöpfe:
+Buttons:
 
-* **Öffnen** zeigt den Inhalt: jedes Konto mit seinen Charakteren.
-  * **Ganzes Konto wiederherstellen** setzt alle Charaktere des Kontos auf den Stand des Backups. Charaktere, die es damals noch nicht gab, werden entfernt.
-  * **Wiederherstellen** neben einem Charakter setzt nur diesen zurück.
-  * Ist das Konto online, steht dort „online, zuerst trennen“; gibt es das Konto nicht mehr, lässt es sich nicht wiederherstellen.
-* **Herunterladen** lädt das Backup als ZIP, zum Aufbewahren auf einem anderen Datenträger.
-* **Löschen** entfernt das Backup endgültig.
+* **Open** shows the contents: each account with its characters.
+  * **Restore whole account** resets all characters of the account to the state of the backup. Characters that did not exist back then are removed.
+  * **Restore** next to a character resets only that one.
+  * If the account is online, it says "online, disconnect first"; if the account no longer exists, it cannot be restored.
+* **Download** downloads the backup as a ZIP, to keep it on another drive.
+* **Delete** removes the backup for good.
 
-## Tägliches Backup
+## Daily backup
 
-* **Einmal am Tag alle Konten sichern** – standardmäßig an.
-* **Wie viele tägliche Backups aufbewahren** – 1 bis 365, Standard 14.
+* **Back up all accounts once a day** – on by default.
+* **How many daily backups to keep** – 1 to 365, default 14.
 
-Vor jeder Wiederherstellung sichert der Server den aktuellen Stand. Zusätzlich gibt es die Stände nach jedem Ausloggen, die du unter [[Konten]] und [[Charaktere]] mit **Zurücksetzen** nutzt.
+Before every restore, the server saves the current state. In addition there are the states saved after every logout, which you use with **Reset** under [[Accounts]] and [[Characters]].
 
-Die Backups liegen im Datenordner des Servers. Was du außerdem sichern solltest, steht unter [[Daten und Sicherheit|Daten-und-Sicherheit]].
+The backups are stored in the server's data folder. What else you should back up is described in [[Data and Security|Data-and-Security]].

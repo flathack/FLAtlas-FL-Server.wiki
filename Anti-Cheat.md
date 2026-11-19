@@ -1,54 +1,54 @@
 # Anti-Cheat
 
-Freelancer vertraut seinen Spielern bei Geld, Fracht und Position. Der Anti-Cheat von FLAtlas Server prüft, was Spieler an den Server melden, und reagiert nach deinen Regeln. Meldungen sehen Moderatoren, die Regeln ändern Administratoren.
+Freelancer trusts its players with credits, cargo and position. The FLAtlas Server anti-cheat checks what players report to the server and responds according to your rules. Moderators see the reports, administrators change the rules.
 
-![Seite Anti-Cheat](images/anticheat.png)
+![Anti-cheat page](images/anticheat.png)
 
-## Meldungen
+## Reports
 
-Die letzten 100 Verstöße: Zeit, Charakter, Konto, Regel, gemessener **Wert**, eingestellte **Grenze** und die **Folge**. Im Bild hat ein Testspieler absichtlich eine unmögliche Geschwindigkeit gemeldet.
+The last 100 violations: time, character, account, rule, measured **Value**, configured **Limit** and the **Action** taken. In the screenshot a test player deliberately reported an impossible speed.
 
-## Regeln
+## Rules
 
-| Regel | Prüft |
+| Rule | Checks |
 | --- | --- |
-| **Unmögliche Geschwindigkeit oder Teleport** | Bewegung schneller als die Höchstgeschwindigkeit. |
-| **Ungültige Position oder Lage** | Positionen außerhalb des Systems oder unmögliche Werte. |
-| **Steuert fremdes Schiff** | Meldungen für ein Schiff, das nicht dem Spieler gehört. |
-| **Zu großer Geldzuwachs** | Mehr Credits auf einmal als die Grenze. |
-| **Ungültiger Schiffszustand** | Unmögliche Werte für Rumpf und Ausrüstung. |
-| **Ungültige Ware oder Menge** | Unbekannte Waren oder zu große Mengen. |
-| **Unbekannter Schiffstyp** | Ein Schiff, das es in den Spieldaten nicht gibt. |
-| **Zu viele Anfragen** | Mehr Anfragen pro Sekunde als die Grenze. |
-| **Zu viele Schüsse** | Mehr Schüsse pro Sekunde als die Grenze. |
-| **Chat-Flut** | Mehr Chatnachrichten in 10 Sekunden als die Grenze. |
-| **Entwickler-Pakete** | Debug-Befehle, die normale Spiele nie senden. |
+| **Impossible speed or teleport** | Movement faster than the top speed. |
+| **Invalid position or orientation** | Positions outside the system or impossible values. |
+| **Controls another ship** | Reports for a ship that doesn't belong to the player. |
+| **Credit gain too large** | More credits at once than the limit. |
+| **Invalid ship state** | Impossible values for hull and equipment. |
+| **Invalid item or amount** | Unknown goods or amounts that are too large. |
+| **Unknown ship type** | A ship that doesn't exist in the game data. |
+| **Too many requests** | More requests per second than the limit. |
+| **Too many shots** | More shots per second than the limit. |
+| **Chat flood** | More chat messages in 10 seconds than the limit. |
+| **Developer packets** | Debug commands that a normal game never sends. |
 
-Für jede Regel wählst du eine **Reaktion**:
+For each rule you choose a **Response**:
 
-| Reaktion | Wirkung |
+| Response | Effect |
 | --- | --- |
-| **Aus** | Die Regel prüft nichts. |
-| **Nur melden** | Eintrag in den Meldungen, sonst nichts. |
-| **Anfrage verwerfen** | Der Server ignoriert die verdächtige Anfrage. |
-| **Trennen** | Verwirft die Anfrage. Erreicht ein Spieler mit dieser Regel die eingestellte Zahl an Verstößen pro Minute, wird er getrennt. |
-| **Sperren** | Wie Trennen, dazu eine Sperre für die eingestellte Dauer. |
+| **Off** | The rule checks nothing. |
+| **Report only** | An entry in the reports, nothing else. |
+| **Drop request** | The server ignores the suspicious request. |
+| **Disconnect** | Drops the request. If a player reaches the configured number of violations per minute with this rule, they are disconnected. |
+| **Ban** | Like Disconnect, plus a ban for the configured length. |
 
-Ein kurzer Schwall von Anfragen zählt höchstens als ein Verstoß pro Sekunde, damit ein einzelner Moment niemanden trennt.
+A short burst of requests counts as at most one violation per second, so a single moment never disconnects anyone.
 
-**Empfehlung:** Beginne mit **Nur melden**. Verschärfe eine Regel erst, wenn du in den Meldungen siehst, dass sie keine ehrlichen Spieler trifft. Mods mit schnelleren Schiffen oder höheren Preisen brauchen oft höhere Grenzwerte.
+**Recommendation:** start with **Report only**. Only tighten a rule once the reports show that it doesn't hit honest players. Mods with faster ships or higher prices often need higher limits.
 
-## Grenzwerte
+## Limits
 
-| Feld | Standard |
+| Field | Default |
 | --- | --- |
-| Höchstgeschwindigkeit (m/s) | 3000 (Handelsrouten fliegen 2500 m/s) |
-| Größter Geldzuwachs je Anfrage | 2.000.000 |
-| Größte Menge je Anfrage | 5000 |
-| Anfragen je Sekunde | 500 |
-| Schüsse je Sekunde | 60 |
-| Chat-Nachrichten je 10 Sekunden | 20 |
-| Verstöße pro Minute bis Trennen oder Sperren | 3 |
-| Sperrdauer in Stunden | 24 |
+| Top speed (m/s) | 3000 (trade lanes run at 2500 m/s) |
+| Largest credit gain per request | 2,000,000 |
+| Largest amount per request | 5000 |
+| Requests per second | 500 |
+| Shots per second | 60 |
+| Chat messages per 10 seconds | 20 |
+| Violations per minute before disconnect or ban | 3 |
+| Ban length in hours | 24 |
 
-**Speichern** übernimmt Regeln und Grenzwerte sofort.
+**Save** applies rules and limits right away.

@@ -1,39 +1,39 @@
 # Server
 
-Die Seite **Server** zeigt alle Spielserver auf diesem PC. Jeder Server läuft als eigener Prozess mit eigenen Konten, Einstellungen und Backups. Admin-Zugänge und Team-Nachrichten gelten für alle Server.
+The **Server** page shows all game servers on this PC. Each server runs as its own process with its own accounts, settings and backups. Admin logins and team messages apply to all servers.
 
-![Seite Server](images/servers.png)
+![Server page](images/servers.png)
 
-## Die Serverliste
+## The server list
 
-| Spalte | Bedeutung |
+| Column | Meaning |
 | --- | --- |
-| **Name** | Name des Servers, darunter der Spieldaten-Ordner (nur für Administratoren sichtbar). **gewählt** markiert den Server, den die übrigen Seiten gerade zeigen. |
-| **Kennung** | Kurzer, fester Name, unter dem der Server seine Daten ablegt (`data\instances\<kennung>`; der erste Server heißt `main` und nutzt `data`). |
-| **Status** | Läuft, Startet, Stoppt, Gestoppt oder Abgestürzt. |
-| **Spielport** | UDP-Port, unter dem Spieler den Server erreichen. Jeder Server braucht einen eigenen. |
-| **Spielversion** | Die Version, die der Server in der Serverliste des Spiels meldet. |
-| **Spieler** | Online und Höchstzahl. |
-| **Autostart** | Startet den Server mit der Verwaltung. |
+| **Name** | Name of the server, below it the game data folder (only visible to administrators). **selected** marks the server the other pages currently show. |
+| **ID** | Short, fixed name under which the server stores its data (`data\instances\<id>`; the first server is called `main` and uses `data`). |
+| **Status** | Running, Starting, Stopping, Stopped or Crashed. |
+| **Game port** | UDP port players use to reach the server. Each server needs its own. |
+| **Game version** | The version the server reports in the game's server list. |
+| **Players** | Online and maximum. |
+| **Autostart** | Starts the server together with the administration. |
 
-Knöpfe je Server:
+Buttons per server:
 
-* **Öffnen** wählt den Server; alle anderen Seiten zeigen dann seine Daten. Den Server wechselst du auch oben links in der Auswahl **Server**.
-* **Starten / Stoppen / Neu starten** – ab Administrator. Beim Stoppen und Neustarten werden alle Spieler getrennt.
-* **Entfernen** – nur Inhaber. Der Server verschwindet aus der Liste.
+* **Open** selects the server; all other pages then show its data. You can also switch servers in the **Server** selection at the top left.
+* **Start / Stop / Restart** – administrator or higher. Stopping and restarting disconnects all players.
+* **Remove** – owner only. The server disappears from the list.
 
-Stürzt ein Server ab, startet die Verwaltung ihn neu, höchstens dreimal in zehn Minuten.
+If a server crashes, the administration restarts it, at most three times in ten minutes.
 
-## Neuer Server
+## New server
 
-**Neuer Server** (nur Inhaber) fragt nach Kennung, Spielport und optional einem Spieldaten-Ordner. So betreibst du zum Beispiel einen Server mit Originalspiel und einen mit Mod nebeneinander. Mehr dazu unter [[Mehrere Server und Mods|Mehrere-Server-und-Mods]].
+**New server** (owner only) asks for an ID, a game port and optionally a game data folder. This way you can, for example, run one server with the original game and one with a mod side by side. More in [[Multiple Servers and Mods|Multiple-Servers-and-Mods]].
 
-## Web-Verwaltung
+## Web administration
 
-Nur der Inhaber stellt hier ein, wo die Verwaltung erreichbar ist:
+Only the owner sets where the administration can be reached:
 
-* **Adresse** `127.0.0.1` – nur auf diesem PC (Standard und am sichersten).
-* **Adresse** `0.0.0.0` – im ganzen LAN. Oder die Adresse einer bestimmten Netzwerkkarte dieses PCs.
-* **Port** – Standard `8080`.
+* **Address** `127.0.0.1` – only on this PC (default and safest).
+* **Address** `0.0.0.0` – from the whole LAN. Or the address of one specific network adapter of this PC.
+* **Port** – default `8080`.
 
-Die Werte gelten nach **Verwaltung neu starten**. Dabei werden alle Server kurz beendet und wieder gestartet. Die Verwaltung nutzt unverschlüsseltes HTTP; gib sie nur in einem vertrauenswürdigen Netz frei, nie ins Internet.
+The values apply after **Restart administration**. This briefly stops all servers and starts them again. The administration uses unencrypted HTTP; only open it in a trusted network, never to the internet.

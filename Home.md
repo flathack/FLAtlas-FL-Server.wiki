@@ -1,48 +1,50 @@
-# FLAtlas Server – Hilfe
+# FLAtlas Server – Help
 
-FLAtlas Server ist ein Dedicated Server für Freelancer mit einer Verwaltung im Browser. Eine Verwaltung startet und betreut mehrere Spielserver auf einem PC, als Windows-Dienst oder in einem Konsolenfenster.
+FLAtlas Server is a dedicated server for Freelancer with a web administration in the browser. One administration starts and looks after several game servers on one PC, as a Windows service or in a console window.
 
-![Die Übersicht der Web-Verwaltung](images/overview.png)
+![The overview of the web administration](images/overview.png)
 
-## Loslegen
+## Get started
 
-1. [[Installation]] – Paket laden, mit dem Spiel verbinden, als Dienst einrichten.
-2. [[Erste Schritte|Erste-Schritte]] – Inhaber-Zugang anlegen, Server einstellen, im Spiel verbinden.
-3. [[Rollen und Rechte|Rollen-und-Rechte]] – wer in der Verwaltung und im Spiel was darf.
+1. [[Installation]] – download the package, connect it to the game, set it up as a service.
+2. [[Getting Started|Getting-Started]] – create the owner login, set up the server, connect from the game.
+3. [[Roles and Permissions|Roles-and-Permissions]] – who may do what in the administration and in the game.
 
-## Die Seiten der Verwaltung
+## The pages of the administration
 
-Jede Seite der Web-Verwaltung hat hier eine eigene Hilfe mit Bild.
+Every page of the web administration has its own help page with a screenshot.
 
-| Bereich | Seite | Wofür |
+| Area | Page | What for |
 | --- | --- | --- |
-| Betrieb | [[Server]] | Server anlegen, starten, stoppen; Adresse und Port der Verwaltung |
-| | [[Übersicht]] | Status, Spielerzahl, Serverlast, letzte Anti-Cheat-Meldungen |
-| | [[Karte]] | Universum und Systeme mit den Spielern, Teleport per Maus |
-| | [[Nachrichten]] | An Spieler schreiben, Chatverlauf, Servernachricht, Ankündigungen, Team |
-| | [[Konsole]] | Befehle ausführen, Liste aller Befehle |
-| | [[Serverprotokoll]] | Was der Server meldet |
-| Spieler | [[Spieler online|Spieler-online]] | Wer gerade spielt, mit Verbindungsqualität |
-| | [[Konten]] | Konten suchen, sperren, Notizen, Spielrolle, zurücksetzen |
-| | [[Charaktere]] | Guthaben, Versetzen, Reparieren, Übertragen, Zurücksetzen |
-| | [[Backups]] | Sichern, täglich automatisch, wiederherstellen |
-| | [[Spielstart]] | Willkommensnachricht und Startprofil neuer Charaktere |
-| | [[Spielmechaniken]] | Abschüsse, Todesstrafe, Kopfgeld, Duelle, Lager, Arena, Rennen, NPCs … |
-| | [[Anti-Cheat]] | Meldungen, Regeln und Grenzwerte |
-| Verwaltung | [[Einstellungen]] | Name, Passwort, Port, Spielversion, Spieldaten, Verbindung |
-| | [[Admin-Zugänge]] | Logins der Verwaltung und ihre Rollen |
-| | [[Änderungsverlauf]] | Wer wann was geändert hat |
-| | [[Updates]] | Neue Versionen suchen und installieren |
-| | [[Mein Zugang|Mein-Zugang]] | Eigenes Passwort ändern |
-| | [[Über]] | Version, Lizenzen, Links |
+| Operation | [[Server]] | Create, start and stop servers; address and port of the administration |
+| | [[Overview]] | Status, player count, server load, latest anti-cheat reports |
+| | [[Map]] | Universe and systems with the players, teleport by mouse |
+| | [[Messages]] | Write to players, chat history, login message, announcements, team |
+| | [[Console]] | Run commands, list of all commands |
+| | [[Server Log|Server-Log]] | What the server reports |
+| Players | [[Players Online|Players-Online]] | Who is playing right now, with connection quality |
+| | [[Accounts]] | Search, ban, notes, game role, reset accounts |
+| | [[Characters]] | Credits, move, repair, transfer, reset |
+| | [[Backups]] | Back up, daily automatic backups, restore |
+| | [[New Players|New-Players]] | Welcome message and start profile of new characters |
+| | [[Game Mechanics|Game-Mechanics]] | Kills, death penalty, bounties, duels, storage, arena, races, NPCs … |
+| | [[Anti-Cheat]] | Reports, rules and limits |
+| Administration | [[Settings]] | Name, password, port, game version, game data, connection |
+| | [[Admin Logins|Admin-Logins]] | Logins of the administration and their roles |
+| | [[Change History|Change-History]] | Who changed what and when |
+| | [[Updates]] | Check for and install new versions |
+| | [[My Login|My-Login]] | Change your own password |
+| | [[About]] | Version, licenses, links |
 
-## Nachschlagen
+## Reference
 
-* [[Befehle]] – alle Chatbefehle für Spieler, Moderatoren und Administratoren.
-* [[Mehrere Server und Mods|Mehrere-Server-und-Mods]] – Server nebeneinander, Mods, Spielversion.
-* [[Daten und Sicherheit|Daten-und-Sicherheit]] – wo was liegt, was du sichern solltest.
-* [[Fehlerbehebung]] – wenn der Server nicht erscheint oder etwas nicht klappt.
+* [[Commands]] – all chat commands for players, moderators and administrators.
+* [[Multiple Servers and Mods|Multiple-Servers-and-Mods]] – servers side by side, mods, game version.
+* [[Data and Security|Data-and-Security]] – where things are stored and what to back up.
+* [[Troubleshooting]] – when the server doesn't show up or something doesn't work.
 
-## Hilfe und Community
+The administration itself is available in English and German; switch the language at the bottom left of its menu.
 
-Fragen, Fehlermeldungen und Ideen gern im [Discord von FL Atlas](https://discord.gg/fY9qweRWGn). Bitte nenne Serverversion, Spielversion und Mod und was das [[Serverprotokoll]] zeigt.
+## Help and community
+
+Questions, bug reports and ideas are welcome on the [FL Atlas Discord](https://discord.gg/fY9qweRWGn). Please include the server version, game version, mod, and what the [[Server Log|Server-Log]] shows.

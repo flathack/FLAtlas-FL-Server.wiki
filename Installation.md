@@ -1,49 +1,49 @@
 # Installation
 
-## Voraussetzungen
+## Requirements
 
-* **Windows 10 oder neuer.**
-* **Ein installiertes Freelancer.** Der Server kopiert die wenigen Dateien, die er aus dem Spiel braucht, aus deiner eigenen Installation. Das Paket selbst enthält keine Dateien des Spiels; du brauchst eine eigene Kopie.
-* **Netzwerk:** Der Spielport jedes Servers muss im LAN erreichbar sein (Standard **2302**, UDP). Für Spieler aus dem Internet zusätzlich eine Portweiterleitung am Router.
+* **Windows 10 or later.**
+* **An installed Freelancer.** The server copies the few files it needs from your own installation. The package itself contains no game files; you need your own copy of the game.
+* **Network:** each server's game port must be reachable in the LAN (default **2302**, UDP). For players from the internet, also a port forwarding on the router.
 
-## Paket laden und entpacken
+## Download and extract
 
-1. Aus dem [neuesten Release](https://github.com/flathack/FLAtlas-FL-Server/releases/latest) die Datei `FLAtlas-Server-v<version>-win-x86.zip` laden.
-2. Optional die Prüfsumme kontrollieren: Die Datei `…zip.sha256` daneben enthält den SHA-256-Wert.
+1. Download `FLAtlas-Server-v<version>-win-x86.zip` from the [latest release](https://github.com/flathack/FLAtlas-FL-Server/releases/latest).
+2. Optionally check the checksum: the `…zip.sha256` file next to it holds the SHA-256 value.
    ```powershell
    Get-FileHash .\FLAtlas-Server-v0.1.0-win-x86.zip -Algorithm SHA256
    ```
-3. Das ZIP in einen Ordner deiner Wahl entpacken, zum Beispiel `C:\FLAtlas`. Der Ordner braucht Schreibrechte, weil darin auch der Datenordner `data` entsteht.
+3. Extract the ZIP into a folder of your choice, for example `C:\FLAtlas`. The folder needs write access, because the `data` folder is created inside it.
 
-## Mit dem Spiel verbinden
+## Connect to the game
 
-`Spiel verbinden.cmd` doppelklicken. Es sucht Freelancer unter `C:\Program Files (x86)\Microsoft Games\Freelancer` und kopiert die benötigten Dateien in den Programmordner. Liegt dein Spiel woanders, gib den Ordner mit:
+Double-click `Spiel verbinden.cmd` ("connect game"). It looks for Freelancer in `C:\Program Files (x86)\Microsoft Games\Freelancer` and copies the files it needs into the program folder. If your game is somewhere else, pass the folder:
 
 ```powershell
-.\"Spiel verbinden.cmd" "D:\Spiele\Freelancer"
+.\"Spiel verbinden.cmd" "D:\Games\Freelancer"
 ```
 
-## Starten
+## Start
 
-Es gibt zwei Wege:
+There are two ways:
 
-| Weg | Wann | So geht's |
+| Way | When | How |
 | --- | --- | --- |
-| **Konsolenfenster** | Zum Ausprobieren | `Server starten.cmd` doppelklicken. Der Server läuft, solange das Fenster offen ist. |
-| **Windows-Dienst** | Dauerbetrieb | `Dienst installieren.cmd` doppelklicken und die Windows-Abfrage bestätigen. Der Dienst `FLAtlasServer` startet dann mit Windows. `Dienst entfernen.cmd` nimmt ihn wieder heraus. |
+| **Console window** | To try it out | Double-click `Server starten.cmd` ("start server"). The server runs as long as the window is open. |
+| **Windows service** | Permanent operation | Double-click `Dienst installieren.cmd` ("install service") and confirm the Windows prompt. The `FLAtlasServer` service then starts with Windows. `Dienst entfernen.cmd` ("remove service") takes it out again. |
 
-Danach im Browser auf demselben PC **http://127.0.0.1:8080/** öffnen. Weiter geht es mit den [[Erste Schritte|Erste-Schritte]].
+Then open **http://127.0.0.1:8080/** in a browser on the same PC. Continue with [[Getting Started|Getting-Started]].
 
 ## Firewall
 
-Windows fragt beim ersten Start, ob `FLAtlasServer.exe` ins Netz darf. Erlaube den Zugriff für **private Netzwerke**, sonst finden Spieler im LAN den Server nicht. Die Verwaltung selbst lauscht zunächst nur auf `127.0.0.1` und braucht keine Freigabe.
+On the first start, Windows asks whether `FLAtlasServer.exe` may use the network. Allow access for **private networks**, otherwise players in the LAN won't find the server. The administration itself first listens only on `127.0.0.1` and needs no rule.
 
-## Aktualisieren
+## Updating
 
-Spätere Versionen installierst du aus der Verwaltung auf der Seite [[Updates]]. Konten, Einstellungen und Backups im Ordner `data` bleiben dabei erhalten.
+You install later versions from the administration on the [[Updates]] page. Accounts, settings and backups in the `data` folder are kept.
 
-## Deinstallieren
+## Uninstalling
 
-1. Falls eingerichtet: `Dienst entfernen.cmd` ausführen.
-2. Den Ordner `data` sichern, wenn du Konten und Einstellungen behalten willst.
-3. Den Programmordner löschen.
+1. If set up: run `Dienst entfernen.cmd`.
+2. Back up the `data` folder if you want to keep accounts and settings.
+3. Delete the program folder.

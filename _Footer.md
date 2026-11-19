@@ -1,1 +1,1 @@
-FLAtlas Server · [Releases](https://github.com/flathack/FLAtlas-FL-Server/releases) · [Discord](https://discord.gg/fY9qweRWGn) · Freelancer ist ein Spiel von Digital Anvil und Microsoft. FLAtlas Server ist ein unabhängiges Community-Projekt.
+FLAtlas Server · [Releases](https://github.com/flathack/FLAtlas-FL-Server/releases) · [Discord](https://discord.gg/fY9qweRWGn) · Freelancer is a game by Digital Anvil and Microsoft. FLAtlas Server is an independent community project.
