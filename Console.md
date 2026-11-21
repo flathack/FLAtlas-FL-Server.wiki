@@ -10,7 +10,7 @@ The **Console** (moderator or higher) runs chat commands without you being in th
 2. Click **Run** or press Enter.
 3. The answer appears in the box above.
 
-Names with spaces go in quotes, for example `/kick "John Doe"`.
+Names with spaces go in quotes, for example `/kick "John Doe"`. The console answers in the language of the administration, English or German.
 
 In the console the **administration roles** apply: moderators may use the moderation commands, administrators all of them. Every command from the console is recorded in the [Change History](https://github.com/flathack/FLAtlas-FL-Server/wiki/Change-History).
 

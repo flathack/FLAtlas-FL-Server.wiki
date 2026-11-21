@@ -12,7 +12,7 @@ The administration then logs you out, and you log in with the new password.
 
 ## More at the bottom left of the menu
 
-* **Language** of the administration: English or German. It only applies to you, in this browser.
+* **Language** of the administration: English (default) or German. It only applies to you, in this browser.
 * **Log out**.
 
 If you forgot your password, the owner sets a new one under [Admin Logins](https://github.com/flathack/FLAtlas-FL-Server/wiki/Admin-Logins) → **Edit**.

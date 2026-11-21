@@ -33,7 +33,7 @@ The server then reads universe, ships, equipment and texts from the mod. The [[M
 
 The game only shows servers in its server list whose version matches its own `Freelancer.exe`. Mods often change this number so players without the mod don't see the server at all. Empty makes the server report the original game's version.
 
-All players need the same game data as the server, so the same version of the mod.
+All players need the same game data as the server, so the same version of the mod. With different game data players cannot enter the server, and the game's character dialog shows the start ship from their own files.
 
 ## Notes
 

@@ -17,8 +17,8 @@ Each row is a backup with time, kind, who created it and how many accounts and c
 Buttons:
 
 * **Open** shows the contents: each account with its characters.
-  * **Restore whole account** resets all characters of the account to the state of the backup. Characters that did not exist back then are removed.
-  * **Restore** next to a character resets only that one.
+  * **Restore whole account** resets all characters of the account to the state of the backup. Characters that came into the account later are kept and named in the result. If the account would then have more than five characters, the restore is refused and nothing changes. Characters renamed since the backup are skipped, so no character exists twice.
+  * **Restore** next to a character resets only that one. A character that was renamed since the backup is not restored.
   * If the account is online, it says "online, disconnect first"; if the account no longer exists, it cannot be restored.
 * **Download** downloads the backup as a ZIP, to keep it on another drive.
 * **Delete** removes the backup for good.

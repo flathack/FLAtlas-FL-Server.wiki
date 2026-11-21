@@ -22,7 +22,8 @@ Players see their value with `/value`.
 ## Bounties and betting
 
 * **Bounty** – `/bounty <player> <amount>` puts credits on a player; whoever shoots them down gets them. **Minimum bounty** sets the smallest amount. `/bounties` shows the highest.
-* **Duels and free-for-all** – `/duel <player> <amount>` challenges someone to a fight for a stake, `/acceptduel` accepts, `/cancelduel` declines or withdraws the challenge. `/ffa <amount>` starts a free-for-all in the system, `/acceptffa` joins. The winner gets all stakes; whoever logs out or leaves the system loses.
+* **Duels and free-for-all** – `/duel <player> <amount>` challenges someone to a fight for a stake, `/acceptduel` accepts, `/cancelduel` declines or withdraws the challenge. `/ffa <amount>` starts a free-for-all in the system, `/acceptffa` joins. The winner gets all stakes; whoever logs out or leaves the system loses. If the server stops or restarts during a duel or a free-for-all, everybody gets their stake back.
+* **Payouts that cannot be made right away** – winnings, rewards and refunds that do not fit under the credit limit of 999,999,999 or reach no one are kept and paid when the character is online next. The [Change History](https://github.com/flathack/FLAtlas-FL-Server/wiki/Change-History) shows them as **Payout pending**, **Payout made up** or **Payout lost**.
 
 The page shows active bounties, duels and fights.
 

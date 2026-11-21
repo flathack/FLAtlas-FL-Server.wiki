@@ -13,13 +13,12 @@
 | **Server password** | Players need it to join (up to 16 characters). Leaving it empty changes nothing; to remove it, tick **Remove server password**. |
 | **Maximum players** | 1 to 128. |
 | **Game port** | The server's UDP port, default 2302. Each server on the PC needs its own. |
-| **Language of command answers in the game** | German or English for the answers to chat commands. |
 | **Game version** | The version number the server reports in the server list. Empty = original game. See below. |
 | **Game data folder** | A Freelancer installation (with `EXE` and `DATA`) from which the server reads universe, ships, equipment and texts. Empty = the installation the server was set up with. Only the owner may change it. |
 | **Players may damage each other** | Player combat (PvP) on or off. |
 | **Allow new players** | Off: only accounts that already exist may join. |
 
-Player count, player combat, new players, game port, game version and game data only apply after **Restart server**. This disconnects all players. Name, description, password and language apply right after saving.
+Player count, player combat, new players, game port, game version and game data only apply after **Restart server**. This disconnects all players. Name, description and password apply right after saving.
 
 ### Game version and mods
 
@@ -28,6 +27,18 @@ The game only shows servers in its server list whose version number matches its 
 ### Game data folder
 
 The folder must contain `EXE\freelancer.ini`, `EXE\resources.dll` and `DATA\UNIVERSE`, otherwise the administration refuses it. All players need the same game data as the server.
+
+## Restart
+
+| Field | Meaning |
+| --- | --- |
+| **Grace period before a restart (seconds, 0 = at once)** | 0 to 3600, default 60. A restart waits this long. |
+| **Message to the players** | Sent to everyone online when the restart is asked for. `{seconds}` becomes the seconds left. Up to 200 characters. |
+
+* When a restart waits, the players get the message once more ten seconds before.
+* Without players online the server restarts at once.
+* **Restart server** at the bottom of the page asks first and then starts the grace period. While it waits, the button becomes **Force restart**, which restarts at once, also after a question.
+* The same applies to **Restart** on the [[Server]] page.
 
 ## Connection
 
@@ -41,5 +52,5 @@ The server only disconnects a player when the **average stays above the limit fo
 ## Not on this page
 
 * Address and port of the **web administration**: under [[Server]].
-* Your own **language of the administration**: at the bottom left of the menu.
+* Your own **language of the administration**: at the bottom left of the menu. Messages in the game are always English.
 * Start ship and start credits: under [New Players](https://github.com/flathack/FLAtlas-FL-Server/wiki/New-Players).

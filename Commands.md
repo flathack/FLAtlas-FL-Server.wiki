@@ -6,7 +6,7 @@ Players type commands into the game's chat. Moderation and administration comman
 * Which commands a player may use in the game depends on the **game role** you give the account under [[Accounts]] (see [Roles and Permissions](https://github.com/flathack/FLAtlas-FL-Server/wiki/Roles-and-Permissions)).
 * The original game's commands keep working.
 * Commands of the game mechanics only work when the mechanic is switched on under [Game Mechanics](https://github.com/flathack/FLAtlas-FL-Server/wiki/Game-Mechanics).
-* The game answers in the language set under [[Settings]] → **Language of command answers in the game**. Command words work in English and German, for example `/wardrobe head` or `/wardrobe kopf`.
+* The game always answers in English. In the web [[Console]] the answers follow the language of the administration. The German command words of earlier versions still work, for example `/wardrobe kopf` for `/wardrobe head`.
 
 ## For all players
 

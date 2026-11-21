@@ -19,7 +19,9 @@ The **Server** page shows all game servers on this PC. Each server runs as its o
 Buttons per server:
 
 * **Open** selects the server; all other pages then show its data. You can also switch servers in the **Server** selection at the top left.
-* **Start / Stop / Restart** – administrator or higher. Stopping and restarting disconnects all players.
+* **Start / Stop / Restart** – administrator or higher. **Stop** disconnects all players at once.
+* **Restart** asks first, then warns the players and waits for the grace period set under [[Settings]] → **Restart** (60 seconds by default). The list then shows **restart in … s**. Without players online the server restarts at once.
+* While a restart waits, the button becomes **Force restart**: it restarts at once, after a question.
 * **Remove** – owner only. The server disappears from the list.
 
 If a server crashes, the administration restarts it, at most three times in ten minutes.

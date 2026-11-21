@@ -9,7 +9,7 @@ The **Server log** (moderator or higher) shows what the selected game server rep
 * **White lines** are normal messages: start, loaded program parts, logins, created accounts and characters.
 * **Yellow lines** are warnings. Many of them come from the original game and are harmless, for example `alloc_equip: … not supported/equippable`.
 * **Red lines** are errors. Not every one is serious either: `unable to find dll 'DebugLib.dll'` appears on every start and has no effect.
-* `Server läuft und nimmt Anmeldungen an.` ("server is running and accepting logins") means the server is ready. The server writes its own log lines in German.
+* `Server is running and accepts logins.` means the server is ready. The server writes its own log lines in English (up to v0.1.0 they were German).
 
 ## What do I need it for?
 

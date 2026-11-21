@@ -43,7 +43,7 @@ Every page of the web administration has its own help page with a screenshot.
 * [Data and Security](https://github.com/flathack/FLAtlas-FL-Server/wiki/Data-and-Security) – where things are stored and what to back up.
 * [[Troubleshooting]] – when the server doesn't show up or something doesn't work.
 
-The administration itself is available in English and German; switch the language at the bottom left of its menu.
+The administration itself is in English and can be switched to German at the bottom left of its menu. Messages in the game and the server log are always English. What changed in each version is under [[Updates]] → **Changelogs**.
 
 ## Help and community
 
