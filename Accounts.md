@@ -31,6 +31,6 @@ The server keeps a copy of the account every time the player logs out, in additi
 * Backup / Daily backup
 * Before a reset / Before restore
 
-Pick a state and confirm. Characters that did not exist back then are removed. The current state is saved first, so a reset can be undone. The account must be offline.
+Pick a state and confirm. Characters that did not exist back then are kept and named in the result; if the account would then have more than five characters, nothing changes. The current state is saved first, so a reset can be undone. The account must be offline.
 
 To reset a single character, use [[Characters]].
