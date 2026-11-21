@@ -26,16 +26,16 @@ All players need the same game data as their server, so with a mod also the same
 
 ## 4. Set up the team
 
-* Under [[Admin Logins|Admin-Logins]] you create logins for helpers, as viewer, moderator or administrator.
+* Under [Admin Logins](Admin-Logins) you create logins for helpers, as viewer, moderator or administrator.
 * Under [[Accounts]] you give player accounts a **game role**, so they can use moderation or admin commands in the game.
 
-What each role may do is explained in [[Roles and Permissions|Roles-and-Permissions]].
+What each role may do is explained in [Roles and Permissions](Roles-and-Permissions).
 
 ## 5. Shape your server
 
-* [[New Players|New-Players]]: welcome message, start ship, start base and start credits.
+* [New Players](New-Players): welcome message, start ship, start base and start credits.
 * [[Messages]]: message shown at login and repeating announcements.
-* [[Game Mechanics|Game-Mechanics]]: bounties, duels, storage, arena, races and more.
+* [Game Mechanics](Game-Mechanics): bounties, duels, storage, arena, races and more.
 * [[Backups]]: the daily backup is already switched on.
 
 ## 6. Manage from the LAN (optional)

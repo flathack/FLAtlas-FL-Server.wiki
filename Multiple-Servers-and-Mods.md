@@ -27,7 +27,7 @@ Remember the firewall and, if needed, the port forwarding for the new port.
 3. Under **Game version**, enter the mod's version number if it has its own, for example `1.0.1223.11`.
 4. **Restart server**.
 
-The server then reads universe, ships, equipment and texts from the mod. The [[Map]], [[New Players|New-Players]] and the nicknames in commands follow automatically.
+The server then reads universe, ships, equipment and texts from the mod. The [[Map]], [New Players](New-Players) and the nicknames in commands follow automatically.
 
 ### Why the game version?
 

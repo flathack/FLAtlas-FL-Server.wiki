@@ -26,7 +26,7 @@ If a server crashes, the administration restarts it, at most three times in ten 
 
 ## New server
 
-**New server** (owner only) asks for an ID, a game port and optionally a game data folder. This way you can, for example, run one server with the original game and one with a mod side by side. More in [[Multiple Servers and Mods|Multiple-Servers-and-Mods]].
+**New server** (owner only) asks for an ID, a game port and optionally a game data folder. This way you can, for example, run one server with the original game and one with a mod side by side. More in [Multiple Servers and Mods](Multiple-Servers-and-Mods).
 
 ## Web administration
 

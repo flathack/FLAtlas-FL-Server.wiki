@@ -20,7 +20,7 @@ The search field filters by account ID and character names.
 | **Disconnect** | moderator or higher | Kicks the player from the server if they are online. |
 | **Ban / Unban** | moderator or higher | Ban with length and reason. Moderators ban for at most 30 days; only an administrator sets or lifts permanent bans. |
 | **Reset** | administrator or higher | Resets **all characters** of the account to an earlier state. See below. |
-| **Game role** | administrator or higher | **Regular player**, **Moderator** or **Administrator** in the game. See [[Roles and Permissions|Roles-and-Permissions]]. |
+| **Game role** | administrator or higher | **Regular player**, **Moderator** or **Administrator** in the game. See [Roles and Permissions](Roles-and-Permissions). |
 | **Delete** | administrator or higher | Removes the account and all its characters for good. Offline only. |
 
 ## Reset to an earlier state

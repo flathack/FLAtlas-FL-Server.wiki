@@ -20,7 +20,7 @@ Server status, FLAtlas Server version, reported game version, game port and how 
 
 ## Online now
 
-The players with system, location (in space or on a base) and credits. More details and actions are on [[Players Online|Players-Online]].
+The players with system, location (in space or on a base) and credits. More details and actions are on [Players Online](Players-Online).
 
 ## Latest anti-cheat reports
 

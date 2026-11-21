@@ -12,7 +12,7 @@ The **Console** (moderator or higher) runs chat commands without you being in th
 
 Names with spaces go in quotes, for example `/kick "John Doe"`.
 
-In the console the **administration roles** apply: moderators may use the moderation commands, administrators all of them. Every command from the console is recorded in the [[Change History|Change-History]].
+In the console the **administration roles** apply: moderators may use the moderation commands, administrators all of them. Every command from the console is recorded in the [Change History](Change-History).
 
 ## Command list
 

@@ -27,7 +27,7 @@ The `data` folder contains player accounts and the hashes of the admin passwords
 * The first login (owner) can only be created directly on the server PC.
 * After several wrong passwords, logging in is blocked for a few minutes.
 * Passwords are only stored as a PBKDF2 hash.
-* Hand out roles sparingly, see [[Roles and Permissions|Roles-and-Permissions]].
+* Hand out roles sparingly, see [Roles and Permissions](Roles-and-Permissions).
 
 ## Privacy
 

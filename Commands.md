@@ -3,9 +3,9 @@ Players type commands into the game's chat. Moderation and administration comman
 * Names with spaces go in quotes: `/kick "John Doe"`.
 * `<…>` is required, `[…]` is optional, `a|b` means one of them.
 * `/help <command>` explains a command right in the game.
-* Which commands a player may use in the game depends on the **game role** you give the account under [[Accounts]] (see [[Roles and Permissions|Roles-and-Permissions]]).
+* Which commands a player may use in the game depends on the **game role** you give the account under [[Accounts]] (see [Roles and Permissions](Roles-and-Permissions)).
 * The original game's commands keep working.
-* Commands of the game mechanics only work when the mechanic is switched on under [[Game Mechanics|Game-Mechanics]].
+* Commands of the game mechanics only work when the mechanic is switched on under [Game Mechanics](Game-Mechanics).
 * The game answers in the language set under [[Settings]] → **Language of command answers in the game**. Command words work in English and German, for example `/wardrobe head` or `/wardrobe kopf`.
 
 ## For all players

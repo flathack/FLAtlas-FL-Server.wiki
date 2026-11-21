@@ -7,8 +7,8 @@ FLAtlas Server is a dedicated server for Freelancer with a web administration in
 ## Get started
 
 1. [[Installation]] – download the package, connect it to the game, set it up as a service.
-2. [[Getting Started|Getting-Started]] – create the owner login, set up the server, connect from the game.
-3. [[Roles and Permissions|Roles-and-Permissions]] – who may do what in the administration and in the game.
+2. [Getting Started](Getting-Started) – create the owner login, set up the server, connect from the game.
+3. [Roles and Permissions](Roles-and-Permissions) – who may do what in the administration and in the game.
 
 ## The pages of the administration
 
@@ -21,30 +21,30 @@ Every page of the web administration has its own help page with a screenshot.
 | | [[Map]] | Universe and systems with the players, teleport by mouse |
 | | [[Messages]] | Write to players, chat history, login message, announcements, team |
 | | [[Console]] | Run commands, list of all commands |
-| | [[Server Log|Server-Log]] | What the server reports |
-| Players | [[Players Online|Players-Online]] | Who is playing right now, with connection quality |
+| | [Server Log](Server-Log) | What the server reports |
+| Players | [Players Online](Players-Online) | Who is playing right now, with connection quality |
 | | [[Accounts]] | Search, ban, notes, game role, reset accounts |
 | | [[Characters]] | Credits, move, repair, transfer, reset |
 | | [[Backups]] | Back up, daily automatic backups, restore |
-| | [[New Players|New-Players]] | Welcome message and start profile of new characters |
-| | [[Game Mechanics|Game-Mechanics]] | Kills, death penalty, bounties, duels, storage, arena, races, NPCs … |
+| | [New Players](New-Players) | Welcome message and start profile of new characters |
+| | [Game Mechanics](Game-Mechanics) | Kills, death penalty, bounties, duels, storage, arena, races, NPCs … |
 | | [[Anti-Cheat]] | Reports, rules and limits |
 | Administration | [[Settings]] | Name, password, port, game version, game data, connection |
-| | [[Admin Logins|Admin-Logins]] | Logins of the administration and their roles |
-| | [[Change History|Change-History]] | Who changed what and when |
+| | [Admin Logins](Admin-Logins) | Logins of the administration and their roles |
+| | [Change History](Change-History) | Who changed what and when |
 | | [[Updates]] | Check for and install new versions |
-| | [[My Login|My-Login]] | Change your own password |
+| | [My Login](My-Login) | Change your own password |
 | | [[About]] | Version, licenses, links |
 
 ## Reference
 
 * [[Commands]] – all chat commands for players, moderators and administrators.
-* [[Multiple Servers and Mods|Multiple-Servers-and-Mods]] – servers side by side, mods, game version.
-* [[Data and Security|Data-and-Security]] – where things are stored and what to back up.
+* [Multiple Servers and Mods](Multiple-Servers-and-Mods) – servers side by side, mods, game version.
+* [Data and Security](Data-and-Security) – where things are stored and what to back up.
 * [[Troubleshooting]] – when the server doesn't show up or something doesn't work.
 
 The administration itself is available in English and German; switch the language at the bottom left of its menu.
 
 ## Help and community
 
-Questions, bug reports and ideas are welcome on the [FL Atlas Discord](https://discord.gg/fY9qweRWGn). Please include the server version, game version, mod, and what the [[Server Log|Server-Log]] shows.
+Questions, bug reports and ideas are welcome on the [FL Atlas Discord](https://discord.gg/fY9qweRWGn). Please include the server version, game version, mod, and what the [Server Log](Server-Log) shows.

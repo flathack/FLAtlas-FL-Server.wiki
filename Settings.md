@@ -23,7 +23,7 @@ Player count, player combat, new players, game port, game version and game data 
 
 ### Game version and mods
 
-The game only shows servers in its server list whose version number matches its own `Freelancer.exe`. Many mods change this number, for example to `1.0.1223.11`. If you enter the mod's number here, only players with the mod will find the server. More in [[Multiple Servers and Mods|Multiple-Servers-and-Mods]].
+The game only shows servers in its server list whose version number matches its own `Freelancer.exe`. Many mods change this number, for example to `1.0.1223.11`. If you enter the mod's number here, only players with the mod will find the server. More in [Multiple Servers and Mods](Multiple-Servers-and-Mods).
 
 ### Game data folder
 
@@ -36,10 +36,10 @@ The folder must contain `EXE\freelancer.ini`, `EXE\resources.dll` and `DATA\UNIV
 | **Disconnect above ping (ms, 0 = never)** | Disconnects players whose ping is too high. |
 | **Disconnect above packet loss (%, 0 = never)** | Disconnects players with too much packet loss. |
 
-The server only disconnects a player when the **average stays above the limit for a whole minute**, never because of a single spike. This applies right away. You see each player's current values under [[Players Online|Players-Online]].
+The server only disconnects a player when the **average stays above the limit for a whole minute**, never because of a single spike. This applies right away. You see each player's current values under [Players Online](Players-Online).
 
 ## Not on this page
 
 * Address and port of the **web administration**: under [[Server]].
 * Your own **language of the administration**: at the bottom left of the menu.
-* Start ship and start credits: under [[New Players|New-Players]].
+* Start ship and start credits: under [New Players](New-Players).

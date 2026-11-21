@@ -32,7 +32,7 @@ There are two ways:
 | **Console window** | To try it out | Double-click `Server starten.cmd` ("start server"). The server runs as long as the window is open. |
 | **Windows service** | Permanent operation | Double-click `Dienst installieren.cmd` ("install service") and confirm the Windows prompt. The `FLAtlasServer` service then starts with Windows. `Dienst entfernen.cmd` ("remove service") takes it out again. |
 
-Then open **http://127.0.0.1:8080/** in a browser on the same PC. Continue with [[Getting Started|Getting-Started]].
+Then open **http://127.0.0.1:8080/** in a browser on the same PC. Continue with [Getting Started](Getting-Started).
 
 ## Firewall
 

@@ -18,4 +18,4 @@ The **Change history** (administrator or higher) shows who changed what and when
 | **What** | The action. |
 | **Details** | Target of the action, such as account, character, backup or server. |
 
-What the game server reports technically is not here but in the [[Server Log|Server-Log]].
+What the game server reports technically is not here but in the [Server Log](Server-Log).
