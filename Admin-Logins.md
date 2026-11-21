@@ -17,13 +17,13 @@ User name, **Role**, **Status** (active or disabled) and **Last login**.
 * **Administrator** – manages accounts and settings.
 * **Owner** – also the logins.
 
-The exact permissions are listed in [Roles and Permissions](Roles-and-Permissions). Give everyone only the role they need.
+The exact permissions are listed in [Roles and Permissions](https://github.com/flathack/FLAtlas-FL-Server/wiki/Roles-and-Permissions). Give everyone only the role they need.
 
 ## Edit and delete
 
 * **Edit** changes the role, sets a new password (empty = unchanged) or **disables** the login. A disabled login cannot log in but is kept.
 * **Delete** removes the login.
 
-Every change is recorded in the [Change History](Change-History) under **Administration**. Everyone changes their own password under [My Login](My-Login).
+Every change is recorded in the [Change History](https://github.com/flathack/FLAtlas-FL-Server/wiki/Change-History) under **Administration**. Everyone changes their own password under [My Login](https://github.com/flathack/FLAtlas-FL-Server/wiki/My-Login).
 
 The administration stores passwords only as a PBKDF2 hash, never in plain text.

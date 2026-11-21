@@ -1,9 +1,9 @@
-**[FLAtlas Server](Home)**
+**[FLAtlas Server](https://github.com/flathack/FLAtlas-FL-Server/wiki/Home)**
 
 **Get started**
 * [[Installation]]
-* [Getting Started](Getting-Started)
-* [Roles and Permissions](Roles-and-Permissions)
+* [Getting Started](https://github.com/flathack/FLAtlas-FL-Server/wiki/Getting-Started)
+* [Roles and Permissions](https://github.com/flathack/FLAtlas-FL-Server/wiki/Roles-and-Permissions)
 
 **Operation**
 * [[Server]]
@@ -11,27 +11,27 @@
 * [[Map]]
 * [[Messages]]
 * [[Console]]
-* [Server Log](Server-Log)
+* [Server Log](https://github.com/flathack/FLAtlas-FL-Server/wiki/Server-Log)
 
 **Players**
-* [Players Online](Players-Online)
+* [Players Online](https://github.com/flathack/FLAtlas-FL-Server/wiki/Players-Online)
 * [[Accounts]]
 * [[Characters]]
 * [[Backups]]
-* [New Players](New-Players)
-* [Game Mechanics](Game-Mechanics)
+* [New Players](https://github.com/flathack/FLAtlas-FL-Server/wiki/New-Players)
+* [Game Mechanics](https://github.com/flathack/FLAtlas-FL-Server/wiki/Game-Mechanics)
 * [[Anti-Cheat]]
 
 **Administration**
 * [[Settings]]
-* [Admin Logins](Admin-Logins)
-* [Change History](Change-History)
+* [Admin Logins](https://github.com/flathack/FLAtlas-FL-Server/wiki/Admin-Logins)
+* [Change History](https://github.com/flathack/FLAtlas-FL-Server/wiki/Change-History)
 * [[Updates]]
-* [My Login](My-Login)
+* [My Login](https://github.com/flathack/FLAtlas-FL-Server/wiki/My-Login)
 * [[About]]
 
 **Reference**
 * [[Commands]]
-* [Multiple Servers and Mods](Multiple-Servers-and-Mods)
-* [Data and Security](Data-and-Security)
+* [Multiple Servers and Mods](https://github.com/flathack/FLAtlas-FL-Server/wiki/Multiple-Servers-and-Mods)
+* [Data and Security](https://github.com/flathack/FLAtlas-FL-Server/wiki/Data-and-Security)
 * [[Troubleshooting]]

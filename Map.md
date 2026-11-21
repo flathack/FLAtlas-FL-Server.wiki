@@ -25,4 +25,4 @@ Administrators drag a player with the mouse:
 * **Onto a base** on the system map: they land there right away.
 * **Onto a free spot** on the system map: this only works if the player is in space in exactly this system. If the spot is too close to a planet or station, the server refuses, because the ship would be destroyed there.
 
-The administration asks for confirmation before every teleport. The **Move** button in the **Online** list picks the target base from all bases in the universe. If the player is just launching or docking, wait a moment and try again. Every teleport is recorded in the [Change History](Change-History).
+The administration asks for confirmation before every teleport. The **Move** button in the **Online** list picks the target base from all bases in the universe. If the player is just launching or docking, wait a moment and try again. Every teleport is recorded in the [Change History](https://github.com/flathack/FLAtlas-FL-Server/wiki/Change-History).

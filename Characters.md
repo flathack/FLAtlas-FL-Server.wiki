@@ -6,7 +6,7 @@
 
 The search field filters by character name and account ID.
 
-**The character is backed up before every change.** All actions except **Credits** only work while the account is offline; otherwise disconnect the player first under [Players Online](Players-Online).
+**The character is backed up before every change.** All actions except **Credits** only work while the account is offline; otherwise disconnect the player first under [Players Online](https://github.com/flathack/FLAtlas-FL-Server/wiki/Players-Online).
 
 ## Actions (administrator or higher)
 

@@ -30,4 +30,4 @@ Buttons:
 
 Before every restore, the server saves the current state. In addition there are the states saved after every logout, which you use with **Reset** under [[Accounts]] and [[Characters]].
 
-The backups are stored in the server's data folder. What else you should back up is described in [Data and Security](Data-and-Security).
+The backups are stored in the server's data folder. What else you should back up is described in [Data and Security](https://github.com/flathack/FLAtlas-FL-Server/wiki/Data-and-Security).

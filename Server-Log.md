@@ -16,4 +16,4 @@ The **Server log** (moderator or higher) shows what the selected game server rep
 * When a server doesn't start or crashes, the last lines usually tell you why.
 * When asking on Discord, please include the relevant lines.
 
-Who changed what in the administration is not here but in the [Change History](Change-History).
+Who changed what in the administration is not here but in the [Change History](https://github.com/flathack/FLAtlas-FL-Server/wiki/Change-History).

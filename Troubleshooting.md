@@ -6,7 +6,7 @@
 * **Connect directly.** In the server list, enter the **LAN address** of the server PC with the port, for example `192.168.0.10:2302`.
 * **Not `127.0.0.1`.** The game's network layer only listens on real network adapters. Use the LAN address even on the same PC.
 * **Firewall.** `FLAtlasServer.exe` must be allowed in private networks, with the UDP game port.
-* **Is the server running?** Under [[Server]] it must say **Running**, and the [Server Log](Server-Log) must contain the line `Server läuft und nimmt Anmeldungen an.`
+* **Is the server running?** Under [[Server]] it must say **Running**, and the [Server Log](https://github.com/flathack/FLAtlas-FL-Server/wiki/Server-Log) must contain the line `Server läuft und nimmt Anmeldungen an.`
 
 ## Players from the internet can't reach the server
 
@@ -23,17 +23,17 @@
 
 ## "Too many failed attempts"
 
-After several wrong passwords, logging in is blocked for a few minutes. Wait and try again. The owner resets a forgotten password under [Admin Logins](Admin-Logins).
+After several wrong passwords, logging in is blocked for a few minutes. Wait and try again. The owner resets a forgotten password under [Admin Logins](https://github.com/flathack/FLAtlas-FL-Server/wiki/Admin-Logins).
 
 ## A server doesn't start or crashes
 
-* The last lines in the [Server Log](Server-Log) usually name the reason.
+* The last lines in the [Server Log](https://github.com/flathack/FLAtlas-FL-Server/wiki/Server-Log) usually name the reason.
 * Common causes: the game port is already in use (two servers with the same port), or the game data folder is not a complete Freelancer installation.
 * The administration restarts a crashed server at most three times in ten minutes. After that it stays **Crashed** until you start it again under [[Server]].
 
 ## An action on an account or character doesn't work
 
-"The account is online. Please disconnect the player first." – Most changes to characters only work offline. Disconnect the player under [Players Online](Players-Online) and try again right after.
+"The account is online. Please disconnect the player first." – Most changes to characters only work offline. Disconnect the player under [Players Online](https://github.com/flathack/FLAtlas-FL-Server/wiki/Players-Online) and try again right after.
 
 ## The anti-cheat disconnected or banned a player
 
@@ -53,4 +53,4 @@ After several wrong passwords, logging in is blocked for a few minutes. Wait and
 
 ## More questions?
 
-We're happy to help on the [FL Atlas Discord](https://discord.gg/fY9qweRWGn). Please include the server version (under [[About]]), game version, mod, and what the [Server Log](Server-Log) shows.
+We're happy to help on the [FL Atlas Discord](https://discord.gg/fY9qweRWGn). Please include the server version (under [[About]]), game version, mod, and what the [Server Log](https://github.com/flathack/FLAtlas-FL-Server/wiki/Server-Log) shows.
